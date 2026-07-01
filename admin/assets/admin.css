@@ -1,0 +1,38 @@
+.aaw-wrap .aaw-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 20px;
+	margin: 16px 0;
+	max-width: 900px;
+}
+.aaw-columns {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+	flex-wrap: wrap;
+}
+.aaw-col-add { flex: 1 1 380px; max-width: 420px; }
+.aaw-col-list { flex: 2 1 500px; }
+.aaw-wrap textarea, .aaw-wrap select, .aaw-wrap input[type=text], .aaw-wrap input[type=password], .aaw-wrap input[type=number] {
+	width: 100%;
+	max-width: 500px;
+	margin-bottom: 12px;
+}
+.aaw-wrap label { display: block; margin-top: 10px; margin-bottom: 4px; }
+.aaw-category-group { margin-bottom: 14px; border: 1px solid #e2e2e2; border-radius: 4px; padding: 10px; }
+.aaw-category-group summary { cursor: pointer; padding: 6px; }
+.aaw-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	font-size: 12px;
+	font-weight: 600;
+}
+.aaw-badge-pending { background: #fff4e5; color: #9a6700; }
+.aaw-badge-processing { background: #e5f0ff; color: #1a4fa0; }
+.aaw-badge-published, .aaw-badge-success { background: #e6f6e6; color: #1e7d1e; }
+.aaw-badge-failed, .aaw-badge-error { background: #fde8e8; color: #a02525; }
+.aaw-badge-warning { background: #fff4e5; color: #9a6700; }
+.aaw-delete-link { color: #a02525; }
